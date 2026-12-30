@@ -1,0 +1,884 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1. Initialise Vite + TypeScript project at workspace root; configure `vite.config.ts` with `assetsInclude: ['**/*.glb', '**/*.hdr']` and static output directory.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538614923
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538663818
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538952415
+      }
+    ],
+    "1.2. Install Three.js r165, `three/addons` (EffectComposer, passes), `@types/three`, `fast-check`, and `vitest`; pin versions in `package.json`.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538616102
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538968607
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539237684
+      }
+    ],
+    "1.3. Create folder structure: `src/core/`, `src/physics/`, `src/ai/`, `src/track/`, `src/rendering/`, `src/audio/`, `src/ui/`, `src/particles/`, `src/maps/`, `src/vehicles/`, `public/assets/models/`, `public/assets/textures/`, `public/assets/audio/`.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538616676
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538666134
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538948642
+      }
+    ],
+    "1.4. Write `index.html` entry point with fullscreen `<canvas id=\"game\">`, HUD overlay `<div id=\"hud\">`, and UI root `<div id=\"ui\">`; detect WebGL2 support and show upgrade message if absent.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538617878
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538672689
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538960332
+      }
+    ],
+    "1.5. Write `README.md` with local run instructions (`npm install && npm run dev`) and Vercel deploy instructions.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538618626
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538676179
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538956384
+      }
+    ],
+    "2.1. Implement `GameManager` class with `GameState` enum (`MENU | LOADING | COUNTDOWN | RACING | PAUSED | RESULTS`), typed event bus (`emit` / `on`), and state-transition guard preventing illegal transitions.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538619064
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539249024
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539826464
+      }
+    ],
+    "2.2. Implement `InputManager` polling `KeyboardEvent` listeners and exposing a snapshot `InputState` each frame; map W/S/A/D, ArrowUp/Down/Left/Right, Space, Shift, C, R, ESC.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538619817
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539254712
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539827488
+      }
+    ],
+    "2.3. Write Vitest unit tests for `GameManager` state transitions (all valid and invalid paths).": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538620498
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539837762
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539924160
+      }
+    ],
+    "3.1. Implement `VehicleController.update(dt, input)` integrating longitudinal force, drag, braking, speed-dependent steering; return updated `VehicleState`.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538620754
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539940827
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798543376425
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798548590965
+      }
+    ],
+    "3.2. Add surface friction multipliers for `dry`, `wet`, and `snow` surface types wired to `MapDefinition.surfaceType`.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538621036
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798543381543
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798548587825
+      }
+    ],
+    "3.3. Implement handbrake drift: when `input.handbrake === true`, sharply reduce rear lateral grip coefficient allowing rear-wheel slip angle to grow.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538621704
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798548604411
+      }
+    ],
+    "3.4. Implement nitro: on activation deplete `nitroCharge` over `nitroDuration` seconds, multiply `maxForce` by `nitroBoostFactor`, recharge at `nitroRechargeRate` when inactive.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538622058
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798548610143
+      }
+    ],
+    "3.5. Implement ground-projection raycast (downward from vehicle centre); adjust vehicle Y position and pitch/roll to track slope.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538622253
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798548631021
+      }
+    ],
+    "3.6. Implement AABB + sphere collision detection between vehicles and static boundary meshes; apply impulse response and dt clamp (max 50 ms) to prevent tunnelling.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538622505
+      }
+    ],
+    "3.7. Write property-based tests with fast-check (≥100 iterations each): Property 4 monotonic acceleration, Property 5 monotonic deceleration, Property 6 nitro charge round-trip, Property 7 speed-dependent steering monotonicity, Property 8 surface stopping-distance ordering (snow ≥ wet ≥ dry).": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538622762
+      }
+    ],
+    "4.1. Implement `TrackManager` with `CatmullRomCurve3` spline built from `MapDefinition.trackSplinePoints`; expose `getWaypointSpline()` and `getNearestWaypoint(position)`.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538623086
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539947403
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798543391734
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798548590160
+      }
+    ],
+    "4.2. Implement checkpoint crossing detection using per-frame signed-distance sign-change across each `Checkpoint.plane`; update `LapState.nextCheckpointIndex` only when the correct sequential checkpoint is crossed.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538623431
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539964994
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798543394735
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798548588657
+      }
+    ],
+    "4.3. Implement finish-line detection: increment `LapState.currentLap` and record lap time only when `nextCheckpointIndex === checkpoints.length` (all checkpoints passed this lap).": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538623674
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798548615983
+      }
+    ],
+    "4.4. Implement `getRacePosition(vehicleId)` comparator: sort by laps DESC → nextCheckpointIndex DESC → trackDistanceCovered DESC; ensure strict total order (no ties).": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538623915
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539958618
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798548623456
+      }
+    ],
+    "4.5. Implement race completion: when the player vehicle's `currentLap >= totalLaps` and finish line is crossed, emit `RACE_COMPLETE`; `GameManager` transitions to `RESULTS`.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538624151
+      }
+    ],
+    "4.6. Write property-based tests with fast-check (≥100 iterations each): Property 2 checkpoint ordering invariant (arbitrary visit permutations), Property 3 race position total order (arbitrary competitor state arrays).": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538624413
+      }
+    ],
+    "5.1. Define 10 `DrivingProfile` presets spanning `topSpeedFactor` 0.70–1.00, `brakingEagerness` 0.4–1.0, `aggression` 0.2–0.9, `recoverySpeed` 0.5–1.0.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538624640
+      }
+    ],
+    "5.2. Implement pure-pursuit `AIController.update(dt)`: sample lookahead point on waypoint spline, compute required steer angle, produce `VehicleInput`. Target must be drawn from `waypointSpline`, never from player position.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538624879
+      }
+    ],
+    "5.3. Implement curvature-based braking: estimate spline curvature over `brakingLookahead` metres; set `brake` input when curvature exceeds profile threshold.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538625113
+      }
+    ],
+    "5.4. Implement proximity avoidance: scan nearby vehicles within `detectionRadius`, apply lateral waypoint offset as repulsion field.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538625359
+      }
+    ],
+    "5.5. Implement recovery mode: detect off-track condition; after `recoveryDelay` seconds call `resetToCheckpoint(nearestCheckpoint)`; after 3 consecutive recoveries within 10 s, teleport directly to next lap checkpoint.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538625619
+      }
+    ],
+    "5.6. Implement overtake logic: when a faster AI is behind a slower one and lateral space exists, temporarily widen the lookahead offset to pass.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538625894
+      }
+    ],
+    "5.7. Write property-based tests with fast-check (≥100 iterations each): Property 9 AI navigation source independence, Property 10 AI cornering speed bound.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538626195
+      }
+    ],
+    "6.1. Initialise `THREE.WebGLRenderer` with antialiasing, `powerPreference: 'high-performance'`, pixel ratio capped at 2, and `logarithmicDepthBuffer` enabled.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538626478
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539260917
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539824622
+      }
+    ],
+    "6.2. Implement `AssetLoader` using `THREE.GLTFLoader` and `THREE.RGBELoader`; track per-asset load progress and emit aggregate percentage to `UIManager` for the loading screen.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538626751
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539267749
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539825617
+      }
+    ],
+    "6.3. Apply PBR `MeshStandardMaterial` with metalness, roughness, and AO map textures from embedded GLB materials on all loaded meshes.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538627006
+      }
+    ],
+    "6.4. Apply normal map textures to vehicle, road, building, and terrain meshes loaded from GLB.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538627262
+      }
+    ],
+    "6.5. Implement `THREE.InstancedMesh` for repeated environmental objects (trees, rocks, streetlights, buildings); build instance matrices from `MapDefinition` placement data.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538627539
+      }
+    ],
+    "6.6. Implement directional `THREE.DirectionalLight` with `castShadow = true`; configure shadow camera frustum and `mapSize` per quality preset.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538627809
+      }
+    ],
+    "6.7. Implement GI approximation: bake ambient occlusion per map into a lightmap texture; add `THREE.LightProbe` sampled from the HDR sky for High/Ultra presets.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538628086
+      }
+    ],
+    "6.8. Set up `EffectComposer` with passes: `RenderPass` → `SSRPass` (High/Ultra only) → `UnrealBloomPass` → `OutputPass` (tone mapping + gamma).": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538628357
+      }
+    ],
+    "6.9. Implement volumetric-style clouds: layered `ShaderMaterial` on a large plane (High/Ultra) or billboard sprite (Low/Medium); vary density per map; add dense storm layer for Rainstorm Highway.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538628853
+      }
+    ],
+    "6.10. Implement LOD: attach `THREE.LOD` nodes to vehicle models and large environmental meshes with two LOD levels; frustum culling is handled by Three.js built-in.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538629108
+      }
+    ],
+    "6.11. Implement `setQualityPreset(preset)` on `RenderManager`: enable/disable passes, adjust shadow `mapSize`, particle count multiplier, and LOD bias per the quality preset matrix; apply without page reload.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538629408
+      }
+    ],
+    "7.1. Implement `CameraManager` with `chase`, `hood`, and `cockpit` modes; `cycle()` advances mode in that order on C keypress.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538629785
+      },
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539952853
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798543398777
+      },
+      {
+        "executionId": "128fb824-bb72-4539-94c4-0e724c1430ad",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798548586719
+      }
+    ],
+    "7.2. Chase mode: lerp camera position toward `vehicle.position + chaseOffset`, slerp quaternion to face vehicle heading.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538630263
+      }
+    ],
+    "7.3. Hood mode: attach camera to vehicle transform at front-centre offset; orient along vehicle forward axis.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538630560
+      }
+    ],
+    "7.4. Cockpit mode: attach camera to vehicle cabin interior offset; include steering wheel mesh rotation in the view.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538630811
+      }
+    ],
+    "8.1. Build `ParticleSystem` class using `THREE.Points` + custom `ShaderMaterial` reading a texture atlas; implement object-pool of particle slots with per-slot lifetime and velocity integration.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538631202
+      }
+    ],
+    "8.2. Implement exhaust emitter: attach to each vehicle's exhaust bone; `spawnRate` proportional to `throttle`; colour shifts white to grey; intensify on nitro activation.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538631491
+      }
+    ],
+    "8.3. Implement tire-smoke emitter: activate when `driftIntensity > 0.3`; spawn at rear-wheel positions; colour off-white.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538631786
+      }
+    ],
+    "8.4. Implement desert dust emitter: active only on Desert Circuit; `spawnRate` proportional to vehicle speed; spawn at wheel contact points.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538632097
+      }
+    ],
+    "8.5. Implement rain system for Rainstorm Highway: 10 000-particle angled rain sheet using wrap-around logic; splash emitters triggered when vehicles intersect puddle volumes.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538632390
+      }
+    ],
+    "8.6. Implement snow emitter for Snow Mountain: gentle downward drift with slight randomised horizontal spread.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538632657
+      }
+    ],
+    "8.7. Implement collision spark emitter: burst of 20–40 short-lifetime spark particles at impact point, triggered by `PhysicsManager` collision events.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538632927
+      }
+    ],
+    "9.1. Initialise Web Audio API `AudioContext` deferred to first user gesture; load all audio assets for the active map using `fetch` + `decodeAudioData`.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538633240
+      }
+    ],
+    "9.2. Implement per-vehicle engine loop: looping `AudioBufferSourceNode`, `playbackRate` mapped to `speed/maxSpeed` on [0.5, 2.0], `gainNode` tracking `throttle`.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538633537
+      }
+    ],
+    "9.3. Implement tire screech: looping screech sample gated by `driftIntensity > 0.3`, gain proportional to drift intensity.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538633918
+      }
+    ],
+    "9.4. Implement collision sound: one-shot impact sample with positional `PannerNode` based on impact world position.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538634266
+      }
+    ],
+    "9.5. Implement gear-shift click: one-shot sample played when vehicle speed crosses each gear threshold.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538634705
+      }
+    ],
+    "9.6. Implement nitro sound: distinct activation burst sample played on nitro start.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538634986
+      }
+    ],
+    "9.7. Implement ambient audio loop per map (`MapDefinition.ambientAudio`); for Rainstorm Highway, add layered rain and thunder samples with random thunder delay.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538635274
+      }
+    ],
+    "9.8. Implement background music loop; expose `setMusicVolume` and `setSFXVolume` methods wired to settings controls.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538635557
+      }
+    ],
+    "10.1. Build Main Menu DOM: title, logo, Play button, Map Selection carousel (5 maps with names and preview images), Vehicle Selection viewer, Settings panel, Credits screen.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538635859
+      }
+    ],
+    "10.2. Implement Vehicle Selection 3D preview: small dedicated `THREE.WebGLRenderer` on a `<canvas>` element with orbit controls for rotation; show spec table alongside.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538636155
+      }
+    ],
+    "10.3. Build Loading Screen with animated progress bar; `AssetLoader` progress events update the bar percentage.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538636482
+      }
+    ],
+    "10.4. Build race HUD overlay: speedometer (km/h), lap counter, position indicator (N/11), race timer (MM:SS.mmm), nitro bar; update each from `GameManager` state each frame.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538636775
+      }
+    ],
+    "10.5. Build minimap: each frame draw track outline, player dot, and 10 AI dots on a `<canvas>` via 2D context; map world-space positions to minimap-space.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538637087
+      }
+    ],
+    "10.6. Implement countdown overlay: display \"3\", \"2\", \"1\", \"GO!\" as large centred text at 1-second intervals; dismiss on GO; wire to `COUNTDOWN` game state.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538637445
+      }
+    ],
+    "10.7. Build Pause Menu: shown on ESC; Resume, Restart Race, Return to Main Menu buttons; volume sliders duplicated here.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538637856
+      }
+    ],
+    "10.8. Build Results Screen: final ranking table (position, driver name, total time, best lap); Play Again and Return to Main Menu buttons.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538638244
+      }
+    ],
+    "10.9. Implement Settings panel: graphics quality dropdown, music volume slider, SFX volume slider; changes applied live via `RenderManager.setQualityPreset` and `AudioManager`.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538638665
+      }
+    ],
+    "11.1. Author Green Valley `MapDefinition`: 2.4 km track spline, 8 checkpoints, 11 start positions, `surfaceType: 'dry'`; integrate scene GLB with mountain terrain, forest instancing, and daytime sky HDR.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538639469
+      }
+    ],
+    "11.2. Author Desert Circuit `MapDefinition`: 3.1 km spline, 6 checkpoints, `surfaceType: 'dry'`; integrate desert terrain GLB, rock instancing, dust particles, heat-haze UV distortion shader.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538639886
+      }
+    ],
+    "11.3. Author City Night Racing `MapDefinition`: 2.8 km urban spline, 10 checkpoints, `surfaceType: 'dry'`; integrate city scene GLB with emissive neon materials, streetlight point lights, nighttime ambient.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538640379
+      }
+    ],
+    "11.4. Author Snow Mountain `MapDefinition`: 2.2 km mountain-pass spline, 7 checkpoints, `surfaceType: 'snow'`; integrate snow terrain GLB, pine instancing, snow particle system, cold sky HDR.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538640824
+      }
+    ],
+    "11.5. Author Rainstorm Highway `MapDefinition`: 3.5 km highway spline, 8 checkpoints, `surfaceType: 'wet'`; integrate wet highway GLB with high-reflectivity SSR, puddle meshes, rain + lightning system, storm audio.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538641317
+      }
+    ],
+    "11.6. For each map, place invisible collision boundary meshes aligned to road edges; verify no vehicle exits the track without a physics interaction.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538641821
+      }
+    ],
+    "12.1. Import or author 3–5 vehicle GLB models with PBR materials (body paint, glass, rubber, chrome); rig wheel bones for rotation and suspension offsets.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538642240
+      }
+    ],
+    "12.2. Write `VehicleRenderer` applying per-frame: wheel-bone rotation from `wheelRotation`, suspension-bone offset from `suspensionOffset[i]`, body lean from lateral acceleration.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538642586
+      }
+    ],
+    "12.3. Attach headlight and taillight `THREE.SpotLight` / `THREE.PointLight` nodes to vehicle model; enable bloom response from emissive headlight mesh.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538642933
+      }
+    ],
+    "12.4. Define 3–5 `VehicleDefinition` presets with distinct `mass`, `maxForce`, `maxSpeed`, `gripDry/Wet/Snow` values; expose specs in Vehicle Selection UI.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538643354
+      }
+    ],
+    "13.1. Wire `GameManager.startRace(mapId, vehicleId)`: load map assets → show loading screen → place vehicles on grid → run countdown → start race timer → enable controls.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538644151
+      }
+    ],
+    "13.2. Wire `PlayerController` to `InputManager` snapshot; ensure all key bindings produce correct `VehicleInput` values; wire R key to `VehicleController.resetToCheckpoint`.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538644625
+      }
+    ],
+    "13.3. Wire countdown lockout: during `COUNTDOWN` state, force `VehicleInput.throttle = 0`, `steer = 0`, `handbrake = false` for all vehicles.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538645201
+      }
+    ],
+    "13.4. Write property-based test with fast-check (≥100 iterations): Property 1 — any input during countdown leaves vehicle speed and position unchanged.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538645650
+      }
+    ],
+    "13.5. Wire ESC → pause, resume, restart, return-to-menu through `GameManager`; freeze/restore physics and AI state correctly.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538646021
+      }
+    ],
+    "13.6. Wire race-complete event to Results Screen; populate ranking table from final `LapState` records for all 11 vehicles.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538646444
+      }
+    ],
+    "14.1. Profile render loop; identify draw-call hotspots; merge static geometry where possible using `THREE.BufferGeometryUtils.mergeGeometries`.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538646817
+      }
+    ],
+    "14.2. Verify instanced meshes are used for all repeated environment objects on all five maps.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538647220
+      }
+    ],
+    "14.3. Tune LOD distances per object category so the frame budget stays within 16.7 ms (60 FPS) on the High preset.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538647709
+      }
+    ],
+    "14.4. Apply texture compression where the browser supports it (`KTX2` via `KTX2Loader`); fall back to PNG/JPEG.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538648091
+      }
+    ],
+    "14.5. Verify physics dt clamp (max 50 ms) prevents tunnelling during frame spikes on all maps.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538648655
+      }
+    ],
+    "15.1. Run Playwright smoke tests: page load → main menu → start race (each map) → complete one lap → pause → restart → return to menu.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538649154
+      }
+    ],
+    "15.2. Manually verify all five maps are completable end-to-end with all 10 AI opponents finishing.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538649594
+      }
+    ],
+    "15.3. Verify all HUD elements are visible and accurate during a race; verify minimap updates.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538650209
+      }
+    ],
+    "15.4. Verify all three camera modes work and C cycles correctly.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538650845
+      }
+    ],
+    "15.5. Verify graphics quality preset switching applies changes without page reload.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538651086
+      }
+    ],
+    "15.6. Verify audio: engine pitch changes, drift screech, nitro sound, map ambience, music, volume controls.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538651743
+      }
+    ],
+    "15.7. Verify WebGL2 unsupported message appears in a WebGL1-only test browser profile.": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798538652075
+      }
+    ],
+    "1. Project scaffold and build pipeline": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539238520
+      }
+    ],
+    "2. Core GameManager and input": [
+      {
+        "executionId": "60be65bb-a2f1-4ec7-bc65-f5425071e9b1",
+        "chatSessionId": "sess_86c840d5-b872-41a5-a1e0-f3aababa6cc0",
+        "timestamp": 1798539924804
+      }
+    ]
+  }
+}

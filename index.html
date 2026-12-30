@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Racing Championship</title>
+    <style>
+      /* Reset and base layout */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        overflow: hidden;
+        background: #000;
+      }
+
+      /* Full-viewport game canvas */
+      #game {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+
+      /* HUD overlay — sits above the canvas but lets pointer events pass through
+         so mouse clicks still reach the canvas (and game UI) beneath it */
+      #hud {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      /* UI root for menu screens — sits above the HUD */
+      #ui {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 20;
+      }
+
+      /* Upgrade message shown when WebGL2 is unavailable */
+      #webgl-unsupported {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #000;
+        color: #fff;
+        font-family: system-ui, sans-serif;
+        font-size: 1.25rem;
+        text-align: center;
+        padding: 2rem;
+        z-index: 100;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Main 3D rendering surface -->
+    <canvas id="game"></canvas>
+
+    <!-- In-race HUD overlay (speedometer, lap counter, minimap, etc.) -->
+    <div id="hud"></div>
+
+    <!-- UI root for menu screens (main menu, pause, results, loading) -->
+    <div id="ui"></div>
+
+    <script>
+      // Detect WebGL2 support before loading any game code.
+      // If the browser cannot create a WebGL2 context, replace the entire body
+      // with a friendly upgrade prompt so the player knows what to do.
+      (function () {
+        var supported = !!document.createElement("canvas").getContext("webgl2");
+
+        if (!supported) {
+          document.body.innerHTML =
+            '<div id="webgl-unsupported">' +
+            "Your browser does not support WebGL2. " +
+            "Please upgrade to a modern browser such as Chrome 90+ or Firefox 90+." +
+            "</div>";
+        }
+      })();
+    </script>
+
+    <!-- Main entry point — only reached when WebGL2 is available -->
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
